@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flashing Screen</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100vw;
+      height: 100vh;
+      background-color: black;
+      font-family: Arial, sans-serif;
+      font-size: 72px;
+      font-weight: bold;
+      color: white;
+      text-align: center;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  READY FOR<br>CHANGE?<br>
+  <script>
+    let isWhite = false;
+
+    setInterval(() => {
+      document.body.style.backgroundColor = isWhite ? 'black' : 'white';
+      document.body.style.color = isWhite ? 'white' : 'black';
+      isWhite = !isWhite;
+    }, 50);
+  </script>
+</body>
+</html>

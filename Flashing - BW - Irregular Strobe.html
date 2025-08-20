@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Flashing Screen</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100vw;
+      height: 100vh;
+      background-color: black;
+      font-family: Arial, sans-serif;
+      font-size: 72px;
+      font-weight: bold;
+      color: white;
+      text-align: center;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  OBEY<br>CONSUME<br>BELIEVE
+  <script>
+    function flashRandomly() {
+      document.body.style.backgroundColor = document.body.style.backgroundColor === 'black' ? 'white' : 'black';
+      document.body.style.color = document.body.style.backgroundColor === 'black' ? 'white' : 'black';
+
+      const nextInterval = Math.random() * (290 - 27) + 40; // Random interval
+      setTimeout(flashRandomly, nextInterval);
+    }
+
+    flashRandomly(); // Start the flashing
+  </script>
+</body>
+</html>

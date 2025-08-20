@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colour Spectrum Fade</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100vw;
+      height: 100vh;
+      background-color: black;
+      font-family: Arial, sans-serif;
+      font-size: 72px;
+      font-weight: bold;
+      color: white;
+      text-align: center;
+      line-height: 1.5;
+      transition: background-color 80ms linear, color 80ms linear;
+    }
+  </style>
+</head>
+<body>
+  OBEY<br>CONSUME<br>BELIEVE
+  <script>
+    let hue = 0;
+
+    setInterval(() => {
+      hue = (hue + 5) % 360; // Increment hue and loop back at 360
+      document.body.style.backgroundColor = `hsl(${hue}, 100%, 50%)`;
+      document.body.style.color = `hsl(${(hue + 180) % 360}, 100%, 50%)`; // Opposite colour for contrast
+    }, 70);
+  </script>
+</body>
+</html>
